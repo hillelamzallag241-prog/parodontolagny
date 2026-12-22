@@ -80,6 +80,18 @@ for (const file of collectHtml(DIST)) {
     document.body.appendChild(tag);
   }
 
+  // --- Statistiques du cabinet (tableau du Dr Maman) ---
+  // Même outil que le site Aligné : sans cookie, l'IP n'est pas gardée,
+  // un visiteur n'est reconnaissable que le jour même et sur ce site.
+  // Résultats sur https://www.orthodontie-lagny-sur-marne.fr/statistiques
+  if (!document.querySelector('script[data-site="parodonto"]')) {
+    const mesure = document.createElement('script');
+    mesure.defer = true;
+    mesure.src = 'https://www.orthodontie-lagny-sur-marne.fr/mesure.js';
+    mesure.setAttribute('data-site', 'parodonto');
+    document.body.appendChild(mesure);
+  }
+
   writeFileSync(file, dom.serialize());
   n++;
   window.close();
