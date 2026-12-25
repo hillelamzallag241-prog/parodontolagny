@@ -283,6 +283,7 @@ function getFooterFR() {
           <a href="/parodontologue-dampmart.html">Dampmart</a>
           <a href="/parodontologue-vaires-sur-marne.html">Vaires-sur-Marne</a>
           <a href="/parodontologue-brou-sur-chantereine.html">Brou-sur-Chantereine</a>
+          <a href="/parodontologue-villepinte.html">Villepinte</a>
         </div>
 
         <div class="footer-col">

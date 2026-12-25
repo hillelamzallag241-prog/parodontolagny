@@ -27,6 +27,7 @@ export default defineConfig({
         mentions: resolve(__dirname, 'mentions-legales.html'),
         // Pages SEO locales (villes)
         seo_bussy: resolve(__dirname, 'parodontologue-bussy-saint-georges.html'),
+        seo_villepinte: resolve(__dirname, 'parodontologue-villepinte.html'),
         seo_chelles: resolve(__dirname, 'parodontologue-chelles.html'),
         seo_torcy: resolve(__dirname, 'parodontologue-torcy.html'),
         seo_thorigny: resolve(__dirname, 'parodontologue-thorigny-sur-marne.html'),
