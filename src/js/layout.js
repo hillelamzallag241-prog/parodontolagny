@@ -109,6 +109,7 @@ function getHeaderFR(activePage = '') {
           </a>
           <div class="dropdown">
             <a href="/cabinet.html">Notre philosophie</a>
+            <a href="/dentiste-lagny-sur-marne.html">Dentiste à Lagny</a>
             <a href="/equipe.html">L'équipe</a>
             <a href="/tarifs.html">Tarifs</a>
             <a href="/infos-pratiques.html">Infos pratiques</a>
@@ -245,6 +246,7 @@ function getFooterFR() {
         <div class="footer-col">
           <h4>Le Cabinet</h4>
           <a href="/cabinet.html">Notre philosophie</a>
+          <a href="/dentiste-lagny-sur-marne.html">Dentiste à Lagny</a>
           <a href="/equipe.html">L'équipe</a>
           <a href="/tarifs.html">Tarifs</a>
           <a href="/infos-pratiques.html">Infos pratiques</a>

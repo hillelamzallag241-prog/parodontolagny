@@ -4,13 +4,19 @@
   <!-- ===== Pages FR ===== -->
   <url>
     <loc>https://dentiste-parodontologie-lagny.fr/</loc>
-    <lastmod>2026-07-12</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dentiste-parodontologie-lagny.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dentiste-parodontologie-lagny.fr/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://dentiste-parodontologie-lagny.fr/zh/index.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dentiste-parodontologie-lagny.fr/"/>
+  </url>
+  <url>
+    <loc>https://dentiste-parodontologie-lagny.fr/dentiste-lagny-sur-marne.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://dentiste-parodontologie-lagny.fr/cabinet.html</loc>

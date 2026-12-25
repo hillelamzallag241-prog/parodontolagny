@@ -9,6 +9,7 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         cabinet: resolve(__dirname, 'cabinet.html'),
         equipe: resolve(__dirname, 'equipe.html'),
+        dentiste_lagny: resolve(__dirname, 'dentiste-lagny-sur-marne.html'),
         tarifs: resolve(__dirname, 'tarifs.html'),
         infos: resolve(__dirname, 'infos-pratiques.html'),
         maladies: resolve(__dirname, 'maladies-parodontales.html'),
