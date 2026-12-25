@@ -250,6 +250,7 @@ function getFooterFR() {
           <a href="/equipe.html">L'équipe</a>
           <a href="/tarifs.html">Tarifs</a>
           <a href="/infos-pratiques.html">Infos pratiques</a>
+          <a href="https://www.orthodontie-lagny-sur-marne.fr/">Orthodontie, Dr Maman</a>
           <a href="/faq.html">FAQ</a>
         </div>
 

@@ -14,11 +14,11 @@ export function injectOrganizationSchema() {
     "@id": `${SITE_URL}/#organization`,
     "name": "Parodonto'Lagny — Cabinet de Parodontologie",
     "alternateName": "Cabinet Parodonto'Lagny",
-    "description": "Cabinet de parodontologie spécialisé dans le diagnostic, le traitement et le suivi des maladies parodontales à Lagny-sur-Marne. Dirigé par le Dr. Rebecca Cohen.",
+    "description": "Cabinet dentaire orienté en parodontologie à Lagny-sur-Marne : diagnostic, traitement et suivi des maladies des gencives par le Dr Rebecca Cohen, chirurgien-dentiste.",
     "url": SITE_URL,
     "logo": `${SITE_URL}/logo-mark.png`,
     "image": `${SITE_URL}/og-image.png`,
-    "telephone": "",
+    "telephone": "+33970667767",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "46 Rue du Chemin de Fer",
@@ -113,9 +113,15 @@ export function injectOrganizationSchema() {
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "09:00",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "09:30",
         "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "09:30",
+        "closes": "14:00"
       }
     ],
     "medicalSpecialty": {
